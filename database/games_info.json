@@ -138638,6 +138638,18 @@
 			],
 			"gamesSwitch2": [
 				{
+					"gameName": "Xenoblade Chronicles 2 – Nintendo Switch 2 Edition",
+					"gameID": [
+						"0100E95004038000"
+					],
+					"amiiboUsage": [
+						{
+							"Usage": "Receive useful items and experience points",
+							"write": false
+						}
+					]
+				},
+				{
 					"gameName": "Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition",
 					"gameID": [
 						"0100FF500E34A000"
@@ -138681,6 +138693,22 @@
 				}
 			],
 			"gamesSwitch2": [
+				{
+					"gameName": "Xenoblade Chronicles 2 – Nintendo Switch 2 Edition",
+					"gameID": [
+						"0100E95004038000"
+					],
+					"amiiboUsage": [
+						{
+							"Usage": "Receive useful items and experience points",
+							"write": false
+						},
+						{
+							"Usage": "Unlock the New Style Pyra/Mythra appearance early",
+							"write": false
+						}
+					]
+				},
 				{
 					"gameName": "Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition",
 					"gameID": [
@@ -138726,6 +138754,22 @@
 			],
 			"gamesSwitch2": [
 				{
+					"gameName": "Xenoblade Chronicles 2 – Nintendo Switch 2 Edition",
+					"gameID": [
+						"0100E95004038000"
+					],
+					"amiiboUsage": [
+						{
+							"Usage": "Receive useful items and experience points",
+							"write": false
+						},
+						{
+							"Usage": "Unlock the New Style Pyra/Mythra appearance early",
+							"write": false
+						}
+					]
+				},
+				{
 					"gameName": "Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition",
 					"gameID": [
 						"0100FF500E34A000"
@@ -138758,6 +138802,18 @@
 			],
 			"gamesSwitch2": [
 				{
+					"gameName": "Xenoblade Chronicles 2 – Nintendo Switch 2 Edition",
+					"gameID": [
+						"0100E95004038000"
+					],
+					"amiiboUsage": [
+						{
+							"Usage": "Receive useful items and experience points",
+							"write": false
+						}
+					]
+				},
+				{
 					"gameName": "Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition",
 					"gameID": [
 						"0100FF500E34A000"
@@ -138789,6 +138845,18 @@
 				}
 			],
 			"gamesSwitch2": [
+				{
+					"gameName": "Xenoblade Chronicles 2 – Nintendo Switch 2 Edition",
+					"gameID": [
+						"0100E95004038000"
+					],
+					"amiiboUsage": [
+						{
+							"Usage": "Receive useful items and experience points",
+							"write": false
+						}
+					]
+				},
 				{
 					"gameName": "Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition",
 					"gameID": [
