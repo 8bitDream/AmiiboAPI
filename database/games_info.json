@@ -138650,6 +138650,18 @@
 					]
 				},
 				{
+					"gameName": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition",
+					"gameID": [
+						"010074F013262000"
+					],
+					"amiiboUsage": [
+						{
+							"Usage": "Unlock a character-specific weapon skin for characters using the Swordfighter Class",
+							"write": false
+						}
+					]
+				},
+				{
 					"gameName": "Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition",
 					"gameID": [
 						"0100FF500E34A000"
@@ -138705,6 +138717,18 @@
 						},
 						{
 							"Usage": "Unlock the New Style Pyra/Mythra appearance early",
+							"write": false
+						}
+					]
+				},
+				{
+					"gameName": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition",
+					"gameID": [
+						"010074F013262000"
+					],
+					"amiiboUsage": [
+						{
+							"Usage": "Unlock a character-specific weapon skin for characters using the Swordfighter Class",
 							"write": false
 						}
 					]
@@ -138770,6 +138794,18 @@
 					]
 				},
 				{
+					"gameName": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition",
+					"gameID": [
+						"010074F013262000"
+					],
+					"amiiboUsage": [
+						{
+							"Usage": "Unlock a character-specific weapon skin for characters using the Swordfighter Class",
+							"write": false
+						}
+					]
+				},
+				{
 					"gameName": "Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition",
 					"gameID": [
 						"0100FF500E34A000"
@@ -138814,6 +138850,18 @@
 					]
 				},
 				{
+					"gameName": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition",
+					"gameID": [
+						"010074F013262000"
+					],
+					"amiiboUsage": [
+						{
+							"Usage": "Unlock the “N’s Consul Suit” outfit for Noah as well as Noah, Lanz, and Eunie costumes without jackets",
+							"write": false
+						}
+					]
+				},
+				{
 					"gameName": "Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition",
 					"gameID": [
 						"0100FF500E34A000"
@@ -138853,6 +138901,18 @@
 					"amiiboUsage": [
 						{
 							"Usage": "Receive useful items and experience points",
+							"write": false
+						}
+					]
+				},
+				{
+					"gameName": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition",
+					"gameID": [
+						"010074F013262000"
+					],
+					"amiiboUsage": [
+						{
+							"Usage": "Unlock the “M’s Consul Suit” outfit for Mio as well as Mio, Sena, and Taion costumes without jackets",
 							"write": false
 						}
 					]
