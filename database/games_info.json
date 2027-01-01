@@ -139842,6 +139842,19 @@
 					]
 				},
 				{
+					"gameName": "Mega Man: Dual Override",
+					"gameID": [
+						"0100462026E9C000",
+						"04004370299E6000"
+					],
+					"amiiboUsage": [
+						{
+							"Usage": "Receive a random recovery item from Eddie",
+							"write": false
+						}
+					]
+				},
+				{
 					"gameName": "Resident Evil Revelations",
 					"gameID": [
 						"0100643002136000"
@@ -139878,7 +139891,21 @@
 					]
 				}
 			],
-			"gamesSwitch2": []
+			"gamesSwitch2": [
+				{
+					"gameName": "Mega Man: Dual Override",
+					"gameID": [
+						"0100462026E9C000",
+						"04004370299E6000"
+					],
+					"amiiboUsage": [
+						{
+							"Usage": "Receive a random recovery item from Eddie",
+							"write": false
+						}
+					]
+				}
+			]
 		},
 		"0x3480000002580002": {
 			"games3DS": [
@@ -140029,6 +140056,19 @@
 					]
 				},
 				{
+					"gameName": "Mega Man: Dual Override",
+					"gameID": [
+						"0100462026E9C000",
+						"04004370299E6000"
+					],
+					"amiiboUsage": [
+						{
+							"Usage": "Receive a random recovery item from Eddie",
+							"write": false
+						}
+					]
+				},
+				{
 					"gameName": "Resident Evil Revelations",
 					"gameID": [
 						"0100643002136000"
@@ -140065,7 +140105,21 @@
 					]
 				}
 			],
-			"gamesSwitch2": []
+			"gamesSwitch2": [
+				{
+					"gameName": "Mega Man: Dual Override",
+					"gameID": [
+						"0100462026E9C000",
+						"04004370299E6000"
+					],
+					"amiiboUsage": [
+						{
+							"Usage": "Receive a random recovery item from Eddie",
+							"write": false
+						}
+					]
+				}
+			]
 		},
 		"0x3480000003791502": {
 			"games3DS": [
@@ -140216,6 +140270,19 @@
 					]
 				},
 				{
+					"gameName": "Mega Man: Dual Override",
+					"gameID": [
+						"0100462026E9C000",
+						"04004370299E6000"
+					],
+					"amiiboUsage": [
+						{
+							"Usage": "Receive a random recovery item from Eddie",
+							"write": false
+						}
+					]
+				},
+				{
 					"gameName": "Resident Evil Revelations",
 					"gameID": [
 						"0100643002136000"
@@ -140252,7 +140319,21 @@
 					]
 				}
 			],
-			"gamesSwitch2": []
+			"gamesSwitch2": [
+				{
+					"gameName": "Mega Man: Dual Override",
+					"gameID": [
+						"0100462026E9C000",
+						"04004370299E6000"
+					],
+					"amiiboUsage": [
+						{
+							"Usage": "Receive a random recovery item from Eddie",
+							"write": false
+						}
+					]
+				}
+			]
 		},
 		"0x34c0000002530002": {
 			"games3DS": [
